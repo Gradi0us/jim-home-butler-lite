@@ -1,0 +1,6 @@
+torch>=2.5
+transformers>=4.51
+peft>=0.15
+huggingface_hub>=0.30
+ddgs             # free web search when no BRAVE_API_KEY
+pychromecast>=14   # optional: music on Google/Nest speakers

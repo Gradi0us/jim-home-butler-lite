@@ -1,0 +1,7 @@
+Jim Lite — home butler assistant
+Copyright 2026 minhhoangg
+
+This project includes a LoRA adapter (adapter/) fine-tuned on top of
+Qwen3-0.6B by the Qwen Team, Alibaba Cloud, licensed under the Apache License 2.0
+(https://huggingface.co/Qwen/Qwen3-0.6B). The base model weights are not
+redistributed here; download_base.py fetches them from Hugging Face.
